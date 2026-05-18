@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardBackgroundColor="@color/safety_dark_grey"
+    app:cardCornerRadius="12dp"
+    app:strokeColor="@color/error_red"
+    app:strokeWidth="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/btn_sos"
+                android:textColor="@color/error_red"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/tvSosTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_hint"
+                android:textSize="12sp"
+                tools:text="12:00:00, 24 Oct"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvSosMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"
+            tools:text="Worker example@gmail.com triggered SOS"/>
+
+        <TextView
+            android:id="@+id/tvSosLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/pastel_blue"
+            android:textSize="14sp"
+            app:drawableStartCompat="@android:drawable/ic_menu_mylocation"
+            android:drawablePadding="8dp"
+            app:drawableTint="@color/pastel_blue"
+            android:layout_marginBottom="16dp"
+            tools:text="Location: 12.97, 77.59"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAcknowledge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:text="@string/acknowledge_sos"
+            android:backgroundTint="@color/error_red"
+            android:textColor="@color/white"
+            style="@style/Widget.Material3.Button.TonalButton"/>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

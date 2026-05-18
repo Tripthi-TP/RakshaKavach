@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/safety_black">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/title_raksha_kavach"
+                android:textColor="@color/safety_yellow"
+                android:textSize="36sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:layout_marginBottom="8dp"
+                android:gravity="center"
+                android:letterSpacing="0.05"/>
+
+            <TextView
+                android:id="@+id/tvSafetyScore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Safety Score: 0 | Streak: 0 days"
+                android:textColor="@color/safety_yellow"
+                android:textSize="16sp"
+                android:layout_marginBottom="24dp" />
+
+            <!-- SOS Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSos"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:text="@string/btn_sos"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/error_red"
+                android:textColor="@color/white"
+                app:icon="@android:drawable/ic_dialog_alert"
+                app:iconTint="@color/white"
+                app:iconSize="32dp"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="24dp"
+                app:strokeColor="@color/white"
+                app:strokeWidth="2dp"/>
+
+            <!-- Current Safety Status Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardSafetyStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="@color/safety_dark_grey"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/safety_yellow"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_current_safety_level"
+                        android:textColor="@color/white"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.1"
+                        android:layout_marginBottom="12dp"/>
+
+                    <TextView
+                        android:id="@+id/tvMainRiskLevel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/status_not_audited"
+                        android:textColor="@color/text_hint"
+                        android:textSize="32sp"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif-black"
+                        android:gravity="center"/>
+
+                    <TextView
+                        android:id="@+id/tvLastAuditTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/prompt_complete_checklist"
+                        android:textColor="@color/text_hint"
+                        android:textSize="13sp"
+                        android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Select Today's Task:"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:layout_marginBottom="12dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWelding"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:text="@string/welding"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/safety_dark_grey"
+                android:textColor="@color/safety_yellow"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/safety_yellow"
+                app:icon="@android:drawable/ic_menu_edit"
+                app:iconTint="@color/safety_yellow"
+                app:iconSize="24dp"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="16dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnHeight"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:text="@string/height_work"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/safety_dark_grey"
+                android:textColor="@color/safety_yellow"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/safety_yellow"
+                app:icon="@android:drawable/ic_menu_directions"
+                app:iconTint="@color/safety_yellow"
+                app:iconSize="24dp"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="16dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDigging"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:text="@string/digging_trench"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/safety_dark_grey"
+                android:textColor="@color/safety_yellow"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/safety_yellow"
+                app:icon="@android:drawable/ic_menu_help"
+                app:iconTint="@color/safety_yellow"
+                app:iconSize="24dp"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="24dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnReportIncident"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:text="@string/report_incident_near_miss"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/safety_orange"
+                android:textColor="@color/black"
+                app:icon="@android:drawable/ic_dialog_alert"
+                app:iconTint="@color/black"
+                app:iconSize="24dp"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="32dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/logout"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/error_red"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

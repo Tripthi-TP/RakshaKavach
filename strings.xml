@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">RakshaKavach</string>
+
+    <string name="login_title">Login</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="login">Login</string>
+    <string name="safety_checklist">Safety Checklist</string>
+    <string name="prompt_register">Dont have an account? Register</string>
+
+    <string name="risk_safe">Safe</string>
+    <string name="risk_medium">Medium Risk</string>
+    <string name="risk_high">High Risk</string>
+    <string name="risk_dangerous">Dangerous</string>
+
+    <string name="analyze_risk">Analyze Risk</string>
+
+    <string name="title_raksha_kavach">Raksha Kavach</string>
+    <string name="btn_sos">EMERGENCY SOS</string>
+    <string name="label_current_safety_level">CURRENT SAFETY LEVEL</string>
+    <string name="status_not_audited">NOT AUDITED</string>
+    <string name="prompt_complete_checklist">Complete checklist to update status</string>
+    <string name="welding">Welding</string>
+    <string name="height_work">Height Work</string>
+    <string name="digging_trench">Digging Trench</string>
+    <string name="report_incident_near_miss">Report Incident/Near Miss</string>
+    <string name="logout">Logout</string>
+
+    <!-- PPE Items -->
+    <string name="ppe_helmet">Safety Helmet</string>
+    <string name="ppe_gloves">Protective Gloves</string>
+    <string name="ppe_boots">Safety Boots</string>
+    <string name="ppe_goggles">Safety Goggles</string>
+    <string name="ppe_harness">Safety Harness</string>
+    <string name="ppe_vest">High-Visibility Vest</string>
+    <string name="ppe_apron">Welding Apron</string>
+
+    <!-- Missing strings -->
+    <string name="title_worker_monitoring">Worker Monitoring</string>
+    <string name="register">Register</string>
+    <string name="select_role">Select Role</string>
+    <string name="role_worker">Worker</string>
+    <string name="role_supervisor">Supervisor</string>
+    <string name="risk_assessment_result">Risk Assessment Result</string>
+    <string name="ai_suggestions_title">AI Suggestions &amp; Likely Injury</string>
+    <string name="ai_analyzing">AI is analyzing&#8230;</string>
+    <string name="back_to_dashboard">Back to Dashboard</string>
+    <string name="sos_active">SOS Active</string>
+    <string name="no_active_sos">No Active SOS</string>
+    <string name="splash_text">Raksha Kavach\nSafety First</string>
+    <string name="supervisor_dashboard">Supervisor Dashboard</string>
+    <string name="label_at_risk_workers">At Risk Workers</string>
+    <string name="label_reports_today">Reports Today</string>
+    <string name="monitor_workers">Monitor Workers</string>
+    <string name="view_incidents">View Incidents</string>
+    <string name="title_view_reports">View Reports</string>
+    <string name="no_reports_found">No reports found</string>
+    <string name="content_desc_incident_image">Incident Image</string>
+    <string name="acknowledge_sos">Acknowledge SOS</string>
+
+    <string name="error_fill_all">Please fill all fields</string>
+    <string name="login_successful">Login successful</string>
+    <string name="registration_successful">Registration successful</string>
+    <string name="label_reporter">Reporter: %1$s</string>
+    <string name="label_location">Location: %1$s</string>
+    <string name="sos_alert_message">EMERGENCY SOS ALERT: %1$s</string>
+    <string name="label_ppe_compliance">PPE Compliance: %1$s</string>
+    <string name="label_last_update">Last Update: %1$s</string>
+
+    <string name="title_safety_map">Live Safety Map</string>
+    <string name="btn_back">Back</string>
+
+    <string name="label_safety_score">Safety Score: %1$d | Streak: %2$d days</string>
+    <string name="label_days_safe">Consecutive Safe Days: %1$d</string>
+    <string name="label_likely_injury">Likely Injury if gear ignored:</string>
+    <string name="status_none">None</string>
+    <string name="select_task_prompt">Select Today\'s Task:</string>
+    <string name="report_incident_title">REPORT INCIDENT</string>
+    <string name="label_description">Description</string>
+    <string name="btn_capture_image">Capture / Select Image</string>
+    <string name="btn_submit_report">SUBMIT REPORT</string>
+    <string name="label_location_fetching">Location: Fetching...</string>
+
+    <!-- New Registration Strings -->
+    <string name="join_raksha_kavach">JOIN RAKSHA KAVACH</string>
+    <string name="create_worker_profile">Create your worker profile</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_employee_id">Employee ID (e.g. RK1023)</string>
+    <string name="hint_job_role">Job Role (Welder, etc.)</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_create_password">Create Password</string>
+    <string name="prompt_login">Already registered? Login here</string>
+</resources>

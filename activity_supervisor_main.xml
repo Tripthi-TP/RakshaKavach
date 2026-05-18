@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/safety_black">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/supervisor_dashboard"
+                android:textColor="@color/safety_yellow"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:layout_marginBottom="32dp"/>
+
+            <!-- SOS Alert Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSosAlerts"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:text="@string/sos_active"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/error_red"
+                android:textColor="@color/white"
+                app:icon="@android:drawable/ic_dialog_alert"
+                app:iconTint="@color/white"
+                app:iconSize="32dp"
+                app:iconGravity="textStart"
+                app:strokeColor="@color/white"
+                app:strokeWidth="2dp"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Stats -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:layout_marginBottom="32dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="4dp"
+                    app:cardBackgroundColor="@color/safety_dark_grey"
+                    app:cardCornerRadius="12dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:gravity="center">
+                        <TextView
+                            android:id="@+id/tvHighRiskCount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="@color/pastel_error"
+                            android:textSize="32sp"
+                            android:textStyle="bold"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_at_risk_workers"
+                            android:textColor="@color/white"
+                            android:textSize="12sp"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="4dp"
+                    app:cardBackgroundColor="@color/safety_dark_grey"
+                    app:cardCornerRadius="12dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:gravity="center">
+                        <TextView
+                            android:id="@+id/tvReportCount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0"
+                            android:textColor="@color/safety_orange"
+                            android:textSize="32sp"
+                            android:textStyle="bold"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/label_reports_today"
+                            android:textColor="@color/white"
+                            android:textSize="12sp"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </GridLayout>
+
+            <!-- Map View Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLiveMap"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:text="Live Safety Map"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/safety_yellow"
+                android:textColor="@color/black"
+                app:icon="@android:drawable/ic_dialog_map"
+                app:iconTint="@color/black"
+                app:iconSize="32dp"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Navigation Buttons -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMonitorWorkers"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:text="@string/monitor_workers"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/safety_dark_grey"
+                android:textColor="@color/safety_yellow"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/safety_yellow"
+                app:icon="@android:drawable/ic_menu_myplaces"
+                app:iconTint="@color/safety_yellow"
+                app:iconSize="32dp"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewIncidents"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:text="@string/view_incidents"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/safety_dark_grey"
+                android:textColor="@color/safety_yellow"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/safety_yellow"
+                app:icon="@android:drawable/ic_menu_view"
+                app:iconTint="@color/safety_yellow"
+                app:iconSize="32dp"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="20dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/logout"
+                style="@style/Widget.App.Button.Large"
+                android:backgroundTint="@color/error_red"
+                android:textColor="@color/white"
+                android:layout_marginTop="32dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
