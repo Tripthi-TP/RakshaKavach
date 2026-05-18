@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.rakshakavach">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:label="RakshaKavach"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RakshaKavach">
+
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBgJ2D8gAhDcrHeuKMskeBtc3vg5KHmYfQ" />
+
+        <!-- ✅ MUST HAVE exported="true" -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Other Activities (no intent filter → exported=false recommended) -->
+        <activity android:name=".LoginActivity" android:exported="false"/>
+        <activity android:name=".RegisterActivity" android:exported="false"/>
+        <activity android:name=".MainActivity" android:exported="false"/>
+        <activity android:name=".ChecklistActivity" android:exported="false"/>
+        <activity android:name=".Incident" android:exported="false"/>
+        <activity android:name=".ReportActivity" android:exported="false"/>
+        <activity android:name=".MonitorWorkersActivity" android:exported="false"/>
+        <activity android:name=".WorkerStatus" android:exported="false"/>
+        <activity android:name=".SosAlertsActivity" android:exported="false"/>
+        <activity android:name=".ViewReportsActivity" android:exported="false"/>
+        <activity android:name=".SupervisorMainActivity" android:exported="false"/>
+        <activity android:name=".SafetyMapActivity" android:exported="false" android:label="@string/title_safety_map"/>
+        <activity android:name=".RiskActivity" android:exported="false"/>
+
+    </application>
+
+</manifest>
